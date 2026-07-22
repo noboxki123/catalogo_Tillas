@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style.css">
+    <title>Catálogo de Zapatillas</title>
+</head>
+<body>
+
+    <header>
+        <h1>Mi Tienda de Zapatillas</h1>
+        <p>Encuentra tu estilo perfecto</p>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#catalogo-seccion">Proyecto</a></li> 
+                <li><a href="Desarrollador.html">Desarrollador</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="catalogo">
+            
+            <article class="producto">
+                <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRzADAfVdW9RkP67SZrbXk3m3M_IaGPPzguAWa3aqrieE7Z1thaRE4WiZUmqzJMIVcmHkrwPeeCURA9nqriCLY3RKpM5n8axlnLS8qOrumyswkL3oFchDSzgEW5LGtWAN6R-VqWPg&usqp=CAc">
+                <h3>Air Force 1</h3>
+                <p>Zapatillas para hombre.</p>
+                <p class="precio">$122.990</p>
+                <button class="btn-comprar" onclick="agregarAlCarrito('Air Force 1')">Añadir al carrito</button>
+            </article>
+
+            <article class="producto">
+                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ9fIUAvjj4Vg2ua9dp5M5ljyC5_RRGsB9vTDHXPkSAkei2p7Q5Y5F1ytYTsV0IrP9PvGCfqnuabHwk0RAe9UVeBdZEdQvniDZHrnYIrP2jdQOQ8wyXL1D8kok">
+                <h3>Air Jordan retro 4 White Cement</h3>
+                <p>Zapatillas para hombre.</p>
+                <p class="precio">$435.760</p>
+                <button class="btn-comprar" onclick="agregarAlCarrito('Air Jordan retro 4 White Cement')">Añadir al carrito</button>
+            </article>
+
+            <article class="producto">
+                <img src="https://cdnimg.retailrocket.net/api/1.0/partner/682c9f4762673c1533d16811/item/172273/picture/?format=jpg&width=496&height=496&scale=both">
+                <h3>Nike Air Max 95 "Big Bubble"</h3>
+                <p>Zapatillas para hombre.</p>
+                <p class="precio">$194.990</p>
+                <button class="btn-comprar" onclick="agregarAlCarrito('Air Jordan retro 4 White Cement')">Añadir al carrito</button>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mi Tienda de Zapatillas. Todos los derechos reservados.
+            <br>
+            Agustin Villegas
+            <br>
+            4° G
+            <br>
+            8/jun/2026
+        </p>
+    </footer>
+
+</body>
+<script>
+        // Declaramos la función que recibe el nombre del modelo de zapatilla
+        function agregarAlCarrito(nombreZapatilla) {
+            // Mostramos una alerta en la pantalla combinando texto estático y la variable
+            alert("¡Añadido al carrito!: Has agregado las " + nombreZapatilla);
+        }
+    </script>
+</html>
